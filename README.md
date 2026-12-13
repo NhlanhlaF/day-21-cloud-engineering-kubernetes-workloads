@@ -21,7 +21,7 @@ Deploy a simple NGINX web application.
 ![Check active context](./screenshots/04-kubectl-config-current-context.png) 
 # Create isolated workspace
 - kubectl create namespace day21
-![Create the namespace](./screenshots/05-kubectl-create-namespace.png)
+![Create the namespace](./screenshots/05-kubectl-create-namespae.png)
 - kubectl config set-context --current --namespace=day21
 ![Set current context namespace](./screenshots/06-kubectl-get-context-current-namespace-day21.png)
 - kubectl get namespace day21
@@ -52,7 +52,7 @@ Deploy a simple NGINX web application.
 - kubectl get pods -o wide
 ![display pods](./screenshots/18-kubectl-get-pod-o-wide.png)
 # Troubleshooting Pods
-- kubectl describe pod POID_NAME 
+- kubectl describe pod POD_NAME 
 ![Retrieve pods](./screenshots/19-kubectl-describe-pod_Part1_01.png)
 ![Retrieve pods](./screenshots/19-kubectl-describe-pod_Part1_02.png)
 ![Retrieve pods](./screenshots/20-kubectl-describe-pod_Part2_01.png)
@@ -66,7 +66,7 @@ Deploy a simple NGINX web application.
 ![Verifying the service](./screenshots/23-kubectl-get-endpoints-web.png)
 # Port-Forwarding
 - kubectl port-forward service/web 8080:80
-![Port-forwarding](./screenshots/24-kubectl-port-forwarding.png)
+![Port-forwarding](./screenshots/24-kubectl-port-forward.png)
 - curl http://localhost:8080
 ![Test the application](./screenshots/25-curl-http-localhost.png)
 # Scale the Application
